@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/background"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Main LinearLayout with product details -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingBottom="60dp"> <!-- Added padding for the bottom navigation -->
+
+        <!-- CardView for the image -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_3sdp">
+
+                <ImageView
+                    android:id="@+id/idimage"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_200sdp"
+                    android:layout_alignParentTop="true"
+                    android:scaleType="fitXY"
+                    android:clipToPadding="false" />
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- CardView for the product details -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="20dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginHorizontal="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="@dimen/_5sdp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Test Text"
+                    android:padding="10dp"
+                    android:layout_marginHorizontal="5dp"
+                    android:textSize="18dp"
+                    style="@style/TextColor"
+                    android:textStyle="bold"/>
+
+                <!-- Price and Quantity section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginHorizontal="5dp">
+
+                    <LinearLayout
+                        android:layout_width="170dp"
+                        android:layout_height="40dp"
+                        android:layout_marginHorizontal="3sp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="Price :"
+                            android:textSize="15sp"
+                            android:padding="5sp"
+                            android:textStyle="bold"
+style="@style/TextColor"
+                            android:layout_marginStart="5sp"/>
+
+                        <TextView
+                            android:id="@+id/dprice"
+                            android:layout_width="wrap_content"
+                            android:text="2000"
+                            android:textSize="15sp"
+                            android:padding="5sp"
+style="@style/Hintcolor"                            android:layout_height="match_parent"/>
+
+                        <TextView
+                            android:id="@+id/price"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="2000"
+                            style="@style/Hintcolor"
+                            android:textSize="15sp"
+                            android:padding="5sp"/>
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/qtyLyt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:visibility="visible">
+
+                        <Button
+                            android:id="@+id/btnMinusQuantity"
+                            android:layout_width="30sp"
+                            android:layout_height="40sp"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginStart="2sp"
+                            android:gravity="center"
+                            android:padding="2dp"
+                            android:text="-" />
+
+                        <TextView
+                            android:id="@+id/tvQuantity"
+                            android:layout_width="wrap_content"
+                            android:layout_height="40sp"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginStart="50dp"
+                            android:layout_marginBottom="0dp"
+                            android:gravity="center"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingEnd="@dimen/_5sdp"
+                            android:text="1"
+style="@style/TextColor"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/btnAddQuantity"
+                            android:layout_width="30sp"
+                            android:layout_height="40sp"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginStart="91dp"
+                            android:layout_marginBottom="0dp"
+                            android:padding="2dp"
+                            android:text="+" />
+                    </RelativeLayout>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/addtocart"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:text="Add To Cart"
+                    android:layout_marginVertical="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="About This Product"
+                    android:padding="10dp"
+                    android:layout_marginHorizontal="5dp"
+                    android:textSize="20dp"
+style="@style/TextColor"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/iddescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="About This Product"
+                    android:padding="10dp"
+                    android:layout_marginHorizontal="5dp"
+                    android:textSize="14dp"
+                    style="@style/TextColor"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+<!--        &lt;!&ndash; Floating Action Button positioned at the bottom right &ndash;&gt;-->
+<!--        <com.google.android.material.floatingactionbutton.FloatingActionButton-->
+<!--            android:id="@+id/floatingActionButton"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_gravity="end|bottom"-->
+<!--            android:layout_marginEnd="20dp"-->
+<!--            android:layout_marginTop="50dp"-->
+<!--            android:clickable="true"-->
+<!--            app:srcCompat="@drawable/ic_add_to_cart" />-->
+    </LinearLayout>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="end|bottom"
+        style="@style/background"
+        app:menu="@menu/bottom_nav_menu"
+        android:layout_alignParentBottom="true"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

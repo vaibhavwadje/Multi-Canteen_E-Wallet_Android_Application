@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    style="@style/background"
+    tools:context=".orderplaced">
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginTop="170dp"
+        android:gravity="center"
+        android:layout_marginStart="30dp"
+        android:src="@drawable/done"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="THANKS FOR PURCHASE"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:textColor="@color/orange"/>
+    <TextView
+        android:id="@+id/txtbal"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Your Wallet Balence is "
+        android:gravity="center"
+        android:textSize="15dp"
+        style="@style/TextColor"/>
+    <Button
+        android:id="@+id/idshop"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="CONTINUE ORDER"
+        android:layout_gravity="center"
+        android:textSize="15dp"
+        android:textColor="@color/white"/>
+
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item
+        android:id="@+id/toolbar_cart"
+        android:icon="@drawable/ic_cart_"
+        android:title="Cart"
+        android:visible="false"
+        tools:ignore="AlwaysShowAction"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/toolbar_logout"
+        android:icon="@drawable/ic_logout_"
+        android:title="Logout"
+        android:visible="false"
+        tools:ignore="AlwaysShowAction"
+        app:showAsAction="always" />
+
+</menu>
